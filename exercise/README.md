@@ -16,9 +16,9 @@ Create the following components:
 ### Your Data
 
 - **3 or more movies** as objects with:
-  - title: string
-  - year: number
-  - rating: number (1-5 stars)   
+  - `title`: string
+  - `year`: number
+  - `rating`: number (1-5 stars)   
 - **3 or more actors** as objects with:
   - `name`: string
   - `age`: number
